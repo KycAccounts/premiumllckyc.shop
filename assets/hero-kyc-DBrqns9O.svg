@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Premium LLC KYC — premium verified LLC accounts">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#003A07"/>
+      <stop offset="55%" stop-color="#628C6A"/>
+      <stop offset="100%" stop-color="#B6E6B8"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDF7EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1050" cy="120" r="220" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="1050" cy="120" r="150" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="120" cy="700" r="180" fill="#FFFFFF" opacity="0.04"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#FCD176"/>
+  <g transform="translate(880,300) rotate(-38) scale(1.1)">
+  <rect x="-14" y="-78" width="28" height="104" rx="10" fill="#FCD176"/>
+  <rect x="-14" y="-78" width="28" height="18" rx="9" fill="#003A07" opacity="0.25"/>
+  <path d="M-14 26 L0 78 L14 26 Z" fill="#FCD176"/>
+  <path d="M-6 40 L0 62 L6 40 Z" fill="#003A07"/>
+  <circle cx="0" cy="34" r="3.5" fill="#003A07"/>
+  <rect x="-14" y="18" width="28" height="6" fill="#003A07" opacity="0.35"/>
+</g>
+  <g transform="translate(1030,520) rotate(-38) scale(0.7)">
+  <rect x="-14" y="-78" width="28" height="104" rx="10" fill="#DFF1DF"/>
+  <rect x="-14" y="-78" width="28" height="18" rx="9" fill="#003A07" opacity="0.25"/>
+  <path d="M-14 26 L0 78 L14 26 Z" fill="#DFF1DF"/>
+  <path d="M-6 40 L0 62 L6 40 Z" fill="#003A07"/>
+  <circle cx="0" cy="34" r="3.5" fill="#003A07"/>
+  <rect x="-14" y="18" width="28" height="6" fill="#003A07" opacity="0.35"/>
+</g>
+  <g transform="translate(730,560) scale(0.55)">
+  <polygon points="58.0,0.0 50.2,13.5 50.2,29.0 36.8,36.8 29.0,50.2 13.5,50.2 0.0,58.0 -13.5,50.2 -29.0,50.2 -36.8,36.8 -50.2,29.0 -50.2,13.5 -58.0,0.0 -50.2,-13.5 -50.2,-29.0 -36.8,-36.8 -29.0,-50.2 -13.5,-50.2 -0.0,-58.0 13.5,-50.2 29.0,-50.2 36.8,-36.8 50.2,-29.0 50.2,-13.5" fill="#FCD176" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="0" cy="0" r="38" fill="#FCD176" stroke="#C9A227" stroke-width="2"/>
+  <path d="M-16 0 l11 11 l22 -24" fill="none" stroke="#003A07" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  <g transform="translate(880,300) scale(1.0)">
+  <polygon points="58.0,0.0 50.2,13.5 50.2,29.0 36.8,36.8 29.0,50.2 13.5,50.2 0.0,58.0 -13.5,50.2 -29.0,50.2 -36.8,36.8 -50.2,29.0 -50.2,13.5 -58.0,0.0 -50.2,-13.5 -50.2,-29.0 -36.8,-36.8 -29.0,-50.2 -13.5,-50.2 -0.0,-58.0 13.5,-50.2 29.0,-50.2 36.8,-36.8 50.2,-29.0 50.2,-13.5" fill="#FCD176" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="0" cy="0" r="38" fill="#FCD176" stroke="#C9A227" stroke-width="2"/>
+  <path d="M-16 0 l11 11 l22 -24" fill="none" stroke="#003A07" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  <g>
+    <rect x="90" y="210" width="560" height="380" rx="22" fill="url(#card)"/>
+    <rect x="90" y="210" width="560" height="380" rx="22" fill="none" stroke="#FCD176" stroke-width="3"/>
+    <rect x="130" y="250" width="150" height="14" rx="7" fill="#B6E6B8"/>
+    <rect x="130" y="280" width="90" height="10" rx="5" fill="#DFF1DF"/>
+    <circle cx="560" cy="272" r="26" fill="#FCD176"/>
+    <path d="M550 272 l7 7 l13 -14" fill="none" stroke="#003A07" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="130" y="360" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#14231A">LLC accounts at the</text>
+    <text x="130" y="416" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#14231A">top shelf — verified.</text>
+    <text x="130" y="470" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#003A07">38 exchanges · KYC passed · limits open</text>
+    <rect x="130" y="510" width="240" height="52" rx="26" fill="#003A07"/>
+    <text x="250" y="544" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">Browse premium LLCs</text>
+  </g>
+  <text x="90" y="680" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF" letter-spacing="4">PREMIUM LLC KYC</text>
+  <text x="90" y="716" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#CDE8CE">premiumllckyc.shop</text>
+</svg>
